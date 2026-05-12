@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<configuration>
+	<appSettings>
+		<add key="usrNAS" value="protecta\usr_srv_pdprd" />
+		<add key="pwdNAS" value="n8MoSti#hu" />
+	</appSettings>
+</configuration>

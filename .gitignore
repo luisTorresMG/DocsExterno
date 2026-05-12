@@ -1,0 +1,10 @@
+# Visual Studio
+.vs/
+
+# Build results
+bin/
+obj/
+
+# Debug y Release
+Debug/
+Release/
